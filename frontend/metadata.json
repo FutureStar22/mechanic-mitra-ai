@@ -1,0 +1,8 @@
+{
+  "name": "Mechanic Mitra AI",
+  "description": "An AI-powered automotive workshop assistant and ITI skill development platform for apprentice mechanics, technicians, and supervisors featuring Live voice interactions, guided diagnostics, digital job cards, supervisor approvals, and Work-to-Learn competency tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
